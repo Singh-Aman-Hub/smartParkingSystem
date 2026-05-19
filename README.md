@@ -89,3 +89,10 @@
     <li><strong>Hibernate:</strong> Object-Relational Mapping (ORM).</li>
     <li><strong>PostgreSQL:</strong> Relational Database Management System.</li>
 </ul>
+
+
+
+SQL requirements
+<img width="1680" height="1050" alt="Screenshot 2026-05-19 at 4 11 59 PM" src="https://github.com/user-attachments/assets/b0964d96-4afb-4914-b888-f7f4a4bc8485" />
+
+<img width="1680" height="1050" alt="Screenshot 2026-05-19 at 4 11 40 PM" src="https://github.com/user-attachments/assets/18dadf48-7d45-46af-8e55-e9773a98a58a" />
