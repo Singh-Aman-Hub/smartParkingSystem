@@ -20,8 +20,9 @@
 <h2>Core Functions</h2>
 
 <h3>Register Vehicle</h3>
-<p>Creates a new vehicle record with owner name, phone number, vehicle number, and vehicle type (BIKE, CAR, TRUCK).</p>
-<p><em>[Screenshot Placeholder: Register Vehicle - Please replace with your image]</em></p>
+<p>Creates a new vehicle record
+ with owner name, phone number, vehicle number, and vehicle type (BIKE, CAR, TRUCK).</p>
+<p><em><img width="1680" height="1050" alt="Screenshot 2026-05-19 at 3 52 51 PM" src="https://github.com/user-attachments/assets/a7716ad7-ee28-46e4-afb5-50ed7879fe0e" /></em></p>
 
 <h3>Find Vehicle</h3>
 <p>Queries the database to retrieve owner details and check if a specific vehicle is currently parked.</p>
@@ -29,31 +30,38 @@
 
 <h3>Park Vehicle</h3>
 <p>Assigns an available parking spot to a vehicle based on the selected allocation strategy. Logs the entry timestamp and generates an active parking record.</p>
-<p><em>[Screenshot Placeholder: Park Vehicle - Please replace with your image]</em></p>
+
 
 <h3>Release Vehicle</h3>
 <p>Ends a vehicle's parking session, computes the total duration, calculates the final amount due, updates the spot status to available, and generates a bill.</p>
-<p><em>[Screenshot Placeholder: Release Vehicle - Please replace with your image]</em></p>
+<p><em><img width="1680" height="1050" alt="Screenshot 2026-05-19 at 3 54 02 PM" src="https://github.com/user-attachments/assets/b9d082ae-6bd8-4592-b128-e47b579d1a6c" />
+</em></p>
 
 <h3>Most Occupied Floors</h3>
 <p>Analyzes current parking data to list floor-wise occupancy rates, highlighting areas with the highest utilization.</p>
-<p><em>[Screenshot Placeholder: Most Occupied Floors - Please replace with your image]</em></p>
+
 
 <h3>Revenue by Vehicle</h3>
 <p>Aggregates the total revenue collected, categorized by the type of vehicle (BIKE, CAR, TRUCK).</p>
-<p><em>[Screenshot Placeholder: Revenue by Vehicle - Please replace with your image]</em></p>
+<p><em><img width="1680" height="1050" alt="Screenshot 2026-05-19 at 3 55 30 PM" src="https://github.com/user-attachments/assets/c62d0193-4ad8-408b-9d02-e5fd84308906" />
+</em></p>
 
 <h3>View Parking Details</h3>
 <p>Validates an active parking session and displays real-time data including Floor Number, Spot ID, and Entry Time.</p>
-<p><em>[Screenshot Placeholder: View Parking Details - Please replace with your image]</em></p>
+<p><em><img width="1223" height="651" alt="Screenshot 2026-05-19 at 3 55 51 PM" src="https://github.com/user-attachments/assets/cadd2dda-49e3-40f7-b6c1-a6a99e34457f" />
+</em></p>
 
 <h3>View Past Bills</h3>
 <p>Fetches the complete historical billing records for a specific vehicle.</p>
-<p><em>[Screenshot Placeholder: View Past Bills - Please replace with your image]</em></p>
+<p><em><img width="1680" height="1050" alt="Screenshot 2026-05-19 at 3 56 27 PM" src="https://github.com/user-attachments/assets/68113cf0-b836-4ce1-85a1-7fb31cc974fe" />
+</em></p>
 
 <hr>
 
 <h2>Database Structure (Tables)</h2>
+
+<img width="1680" height="1050" alt="Screenshot 2026-05-19 at 4 08 38 PM" src="https://github.com/user-attachments/assets/7868d81c-db55-48da-9c2b-1a552493d355" />
+
 
 <p>The system utilizes a relational database architecture. Below are the primary entities mapped to the database tables:</p>
 
